@@ -20,7 +20,7 @@
 
   <ItemGroup>
     <PackageReference Include="JsonSchema.Net" Version="9.5.0" />
-    <PackageReference Include="YamlDotNet" Version="18.1.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <ItemGroup>
